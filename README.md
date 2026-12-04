@@ -1,183 +1,79 @@
 <p align="center">
   <a href="https://mathru.net">
-    <img width="240px" src="https://raw.githubusercontent.com/mathrunet/flutter_masamune/master/.github/images/icon.png" alt="Masamune logo" style="border-radius: 32px"s><br/>
+    <img width="160px" src="https://raw.githubusercontent.com/mathrunet/flutter_masamune/master/.github/images/icon.png" alt="mathru logo" />
   </a>
-  <h1 align="center">Masaru Hirose</h1>
+  <h1 align="center">Masaru Hirose (mathru)</h1>
+  <p align="center">
+    <strong>Building a Rust &amp; AI-Native Full-Stack OSS Ecosystem</strong><br/>
+    95+ Rust crates for Whisker native apps &amp; Cloudflare Workers, Video-as-Code (<code>rereel</code>), and AI agent tooling.
+  </p>
 </p>
 
 <p align="center">
+  <a href="https://github.com/sponsors/mathrunet">
+    <img src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=ff69b4" alt="Sponsor on GitHub" />
+  </a>
   <a href="https://github.com/mathrunet">
-    <img src="https://img.shields.io/static/v1?label=GitHub&message=Follow&logo=GitHub&color=333333&link=https://github.com/mathrunet" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/static/v1?label=GitHub&message=Follow&logo=GitHub&color=333333" alt="Follow on GitHub" />
   </a>
   <a href="https://x.com/mathru">
-    <img src="https://img.shields.io/static/v1?label=@mathru&message=Follow&logo=X&color=0F1419&link=https://x.com/mathru" alt="Follow on X" />
+    <img src="https://img.shields.io/static/v1?label=@mathru&message=Follow&logo=X&color=0F1419" alt="Follow on X" />
   </a>
   <a href="https://www.youtube.com/c/mathrunetchannel">
-    <img src="https://img.shields.io/static/v1?label=YouTube&message=Follow&logo=YouTube&color=FF0000&link=https://www.youtube.com/c/mathrunetchannel" alt="Follow on YouTube" />
+    <img src="https://img.shields.io/static/v1?label=YouTube&message=Subscribe&logo=YouTube&color=FF0000" alt="YouTube" />
+  </a>
+  <a href="https://mathru.net">
+    <img src="https://img.shields.io/static/v1?label=Website&message=mathru.net&color=22d3ee" alt="mathru.net" />
   </a>
 </p>
 
+---
+
+## Featured Open Source
+
+| Project | Stack | Overview |
+|---|---|---|
+| [**`whisker_masamune`**](https://github.com/mathrunet/whisker_masamune) | **Rust / Swift / Kotlin** (68 crates) | Native modules & app foundations (`masamune-whisker-*`) for [Whisker](https://whisker.rs) iOS, Android, web, and desktop apps. |
+| [**`workers_masamune`**](https://github.com/mathrunet/workers_masamune) | **Rust / WebAssembly** (27 crates) | Cloudflare Workers backend crates (`masamune-workers-*`) for D1, KV, R2, Durable Objects, Turso, TiDB, Firestore, Auth, Stripe, App Store / Play Store billing, Push, and Email. |
+| [**`rereel`**](https://github.com/mathrunet/rereel) | **TypeScript / Node.js / FFmpeg** | Video-as-Code toolkit for Remotion & AI agents: lockfile asset hydration, slice-hashed incremental rendering, multi-track audio compilation, and non-destructive retake cutting. |
+| [**`youtube-mcp-server`**](https://github.com/mathrunet/youtube-mcp-server) | **MCP / TypeScript** | 14-tool Model Context Protocol server for real-time YouTube Data API access and AI knowledge curation. |
+| [**`playconsole-cli`**](https://github.com/mathrunet/playconsole-cli) | **CLI** | Fast, lightweight, scriptable CLI for Google Play Console automation. |
+| [**`whisker`**](https://github.com/whiskerrs/whisker) & [**`workers-rs`**](https://github.com/mathrunet/workers-rs) | **Rust Core** | Upstream contributions and maintained forks powering native mobile and Cloudflare Workers toolchains. |
+
+---
+
+## Tech Focus
+
+- **Systems & Cross-Platform**: Rust, Whisker (iOS / Android / Web / Desktop), Swift, Kotlin, WebAssembly
+- **Edge & Cloud Infrastructure**: Cloudflare Workers (D1, KV, R2, Durable Objects), Turso, TiDB Serverless, Firebase / GCP, AWS
+- **AI-Native & Media Pipelines**: MCP Servers, Coding Agent Skills, Video-as-Code (`rereel`, Remotion, FFmpeg), TypeScript / Node.js
+
+---
+
+## Sponsors
+
+My open-source work is made possible by the support of individual developers and organizations. If these crates or tools save your team time, please consider becoming a sponsor!
+
 <p align="center">
-  <a href="https://github.com/sponsors/mathrunet"><img src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=ff69b4&link=https://github.com/sponsors/mathrunet" alt="GitHub Sponsor" /></a>
+  <a href="https://github.com/sponsors/mathrunet">
+    <img src="https://img.shields.io/badge/Become%20a%20Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Become a Sponsor" />
+  </a>
 </p>
 
+### Gold Sponsors
+
+*Your company logo here — [Become a Gold Sponsor](https://github.com/sponsors/mathrunet) (includes top logo placement, priority triage, and monthly technical advisory).*
+
+### Silver Sponsors
+
+*Your company logo here — [Become a Silver Sponsor](https://github.com/sponsors/mathrunet).*
+
+### Backers
+
+*Support on [GitHub Sponsors](https://github.com/sponsors/mathrunet) to get listed here.*
+
 ---
 
-[[GitHub]](https://github.com/mathrunet) | [[YouTube]](https://www.youtube.com/c/mathrunetchannel) | [[Packages]](https://pub.dev/publishers/mathru.net/packages) | [[X]](https://x.com/mathru) | [[LinkedIn]](https://www.linkedin.com/in/mathrunet/) | [[mathru.net]](https://mathru.net)
+## Links
 
----
-
-広瀬マサルと申します。
-
-# スキル / 経験
-
-ほぼすべてのプロダクトにおいて個人/フリーランス/CEO/CTOという立場で0から企画・開発・運用を行った経験があります。
-
-モバイル・デスクトップ・Webアプリ、サーバー、インフラ全てに対応可能でツールからサイト、ゲームまで様々なプロダクトに対応したエンジニアリングが可能です。
-
-## Flutter / Dartによるモバイル / デスクトップ / Webアプリ開発
-
-フリーランス・スタートアップでのIoTや医療関連のアプリ開発経験
-
-ココナラにて50件以上のアプリ開発請負実績（プロ認定取得）
-
-pub.devでのパッケージ/フレームワーク個人開発
-
-## Unityによるモバイル / PCゲーム開発
-
-スタートアップでのリズムソーシャルゲームの開発・運用やソーシャルゲームノーコードツールの開発・運用
-
-Unityアセットの開発とアセットストアでの販売実績
-
-UdemyによるUnity講師業の経験あり
-
-## Webサイトの開発
-
-スタートアップでのWebサイト開発・デザイン・運用
-
-WordPressのプラグイン開発
-
-## サーバーサイド開発
-
-スタートアップでのサーバーサイドの開発（PHP/Laravel、PHP/WordPress、Python/Flask）
-
-FaaSでのサーバーサイド開発（Node.js）
-
-サーバーサイドでのPythonを使った画像解析、歩行解析
-
-ゲームでのサーバーサイドレンダリングシステム開発
-
-## クラウド/インフラ整備
-
-GCP/AWSのクラウドでのインフラ整備経験
-
-Liunxでのサーバー構築経験
-
-## プロジェクトマネージメント / プロデューサー業務
-
-スタートアップのCEOとしてサービス全体のマネージメントを行った実績
-
-また別スタートアップにてプロダクト全体のマネージメントやプロデューサー的な業務を行った経験もあり
-
-## 技術選定 / 開発環境整備
-
-スタートアップのCTOやVPoEとして社内の開発環境の整備や技術選定を行った実績
-
-## コンサルティング業務
-
-ココナラにてアプリ開発に関わるコンサルティングを60件以上実施
-
-みずほ銀行関連企業様にてアプリ開発に関わるコンサルティングを実施
-
-# 経歴
-
-九州工業大学院 情報工学研究科 卒業
-
-KDDI株式会社 入社
-
-チームEGG株式会社 設立 CTOとして就任
-
-株式会社mUniSm 設立 CEOとして就任
-
-ココナラでアプリ開発エンジニアとしてプロ認定
-
-株式会社ORPHE 入社 執行役員 VPoEとして就任
-
-# スキルセット
-
-- Dart / Flutter
-- C#(Unity)
-- PHP(Laravel, WordPress)
-- Python
-- SQL
-- HTML / CSS　（Bootstrap、Tailwind）
-- JavaScript / TypeScript　（AstroJs、NodeJs）
-- Firebase / Firestore
-- TiDB
-- GCP、AWS、Cloudflare
-- Git、Gibhub、Gitlab、Slack、Notion
-- GPT、Gemini、Claude、Cursor
-
-# 実績
-
-## Web
-
-- 個人サイト作成
-    
-    https://mathru.net
-    
-- TeamEgg株式会社での実績
-    - 麻酔科医仕事斡旋サイト
-- 株式会社mUniSmでの実績
-    - ノーコードゲーム作成プラットフォーム開発
-- フリーランスでの実績
-    - 個人WebサイトへのEC機能の実装 等
-
-## Unity
-
-- AssetStoreでのプラグイン販売
-    
-    https://assetstore.unity.com/publishers/45031
-    
-- TeamEgg株式会社での実績
-    - リズムソーシャルゲーム開発
-- 株式会社mUniSmでの実績
-    - ノーコードゲーム作成プラットフォーム開発
-- フリーランスでの実績
-    - アプリ用のサブスクリプションプラグインパッケージの作成
-
-## Flutter
-
-- ココナラでの制作実績
-    - 引越家財補助アプリ
-    - 店舗予約システム
-    - クローズドSNS
-    - カレンダーアプリ
-    - コスプレイヤー・カメラマンマッチングアプリ
-    - 習い事予約システム
-    - 老後貯蓄計画計算アプリ
-    - モルモット育成管理アプリ
-    - ポータルアプリ
-    - 英語学習アプリ
-    - 合コン席決めアプリ
-    - ドライブ映像ストリーミングサービス
-    - ビデオストリーミングSNS
-    - 株の利回り監視・通知アプリ
-    - 医療向けニュースアプリ
-    - クーポンアプリ
-    
-    など
-    
-- Masamune/Katanaフレームワークの開発・配信
-    
-    https://github.com/mathrunet
-    
-    https://pub.dev/publishers/mathru.net/packages
-    
-- 株式会社ORPHEでの実績
-    - ランニング記録アプリ開発
-    - ウォーキング記録アプリ開発
-    - 歩容解析ツールの開発（FlutterWeb）
-    - 医療向け歩行改善ツールの開発
-    - ハードウェアプロダクトのSDK開発・刷新
-    - 社内フレームワーク、ライブラリの開発
+[Website](https://mathru.net) · [GitHub Sponsors](https://github.com/sponsors/mathrunet) · [X (@mathru)](https://x.com/mathru) · [YouTube](https://www.youtube.com/c/mathrunetchannel) · [LinkedIn](https://www.linkedin.com/in/mathrunet/) · [npm (@mathrunet)](https://www.npmjs.com/~mathrunet)
