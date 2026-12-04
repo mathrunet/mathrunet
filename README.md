@@ -36,15 +36,15 @@
 | [**`whisker_masamune`**](https://github.com/mathrunet/whisker_masamune) | **Rust / Swift / Kotlin** (68 crates) | Native modules & app foundations (`masamune-whisker-*`) for [Whisker](https://whisker.rs) iOS, Android, web, and desktop apps. |
 | [**`workers_masamune`**](https://github.com/mathrunet/workers_masamune) | **Rust / WebAssembly** (27 crates) | Cloudflare Workers backend crates (`masamune-workers-*`) for D1, KV, R2, Durable Objects, Turso, TiDB, Firestore, Auth, Stripe, App Store / Play Store billing, Push, and Email. |
 | [**`rereel`**](https://github.com/mathrunet/rereel) | **TypeScript / Node.js / FFmpeg** | Video-as-Code toolkit for Remotion & AI agents: lockfile asset hydration, slice-hashed incremental rendering, multi-track audio compilation, and non-destructive retake cutting. |
-| [**`youtube-mcp-server`**](https://github.com/mathrunet/youtube-mcp-server) | **MCP / TypeScript** | 14-tool Model Context Protocol server for real-time YouTube Data API access and AI knowledge curation. |
-| [**`playconsole-cli`**](https://github.com/mathrunet/playconsole-cli) | **CLI** | Fast, lightweight, scriptable CLI for Google Play Console automation. |
+| [**`flutter_masamune`**](https://github.com/mathrunet/flutter_masamune) | **Flutter / Dart** (pub.dev) | Full-stack Flutter framework & code-generation ecosystem for high-speed, type-safe cross-platform app development. |
+| [**`node_masamune`**](https://github.com/mathrunet/node_masamune) | **Node.js / TypeScript** | Server-side & Cloud Functions packages powering the Masamune framework backend ecosystem. |
 | [**`whisker`**](https://github.com/whiskerrs/whisker) & [**`workers-rs`**](https://github.com/mathrunet/workers-rs) | **Rust Core** | Upstream contributions and maintained forks powering native mobile and Cloudflare Workers toolchains. |
 
 ---
 
 ## Tech Focus
 
-- **Systems & Cross-Platform**: Rust, Whisker (iOS / Android / Web / Desktop), Swift, Kotlin, WebAssembly
+- **Systems & Cross-Platform**: Rust, Whisker (iOS / Android / Web / Desktop), Flutter / Dart, Swift, Kotlin, WebAssembly
 - **Edge & Cloud Infrastructure**: Cloudflare Workers (D1, KV, R2, Durable Objects), Turso, TiDB Serverless, Firebase / GCP, AWS
 - **AI-Native & Media Pipelines**: MCP Servers, Coding Agent Skills, Video-as-Code (`rereel`, Remotion, FFmpeg), TypeScript / Node.js
 
